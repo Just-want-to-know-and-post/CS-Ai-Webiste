@@ -83,17 +83,27 @@ body {
 }
 
 .DRL{
-  max-width: 650px;
   font-weight:bold;
 }
 
-.redbull-content {
+.BED-content {
     display: flex;
     align-items: center;
     gap: 20px;
 }
 
+.BED-content > div {
+    flex: 1;
+    min-width: 0;
+}
+
 .RDI {
+    width: 150px;
+    height: auto;
+    margin-left: auto;
+}
+
+.MDI {
     width: 150px;
     height: auto;
     margin-left: auto;
