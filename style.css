@@ -97,13 +97,13 @@ body {
     min-width: 0;
 }
 
-.RDI {
-    width: 150px;
-    height: auto;
-    margin-left: auto;
-}
-
-.MDI {
+.RDI,
+.MDI,
+.ANDI,
+.GDI,
+.CDI,
+.BDI,
+.C4DI {
     width: 150px;
     height: auto;
     margin-left: auto;
