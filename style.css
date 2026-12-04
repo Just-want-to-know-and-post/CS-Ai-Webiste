@@ -1,0 +1,89 @@
+/* Gradient for website backgrounds */
+body { 
+    background: linear-gradient(to right, #ffb0b053, #ffbfbfab, #ff7272a2); 
+}
+
+
+.Title-Info {
+    text-align: center;
+    max-width: 500px;
+    width: 90%;
+    margin: 0 auto;
+}
+
+
+.NAVBAR{
+    text-align: center;
+}
+
+/* Code to beautify navbar */
+
+.nav-link {
+    display: inline-block;
+    padding: 5px 10px;
+    color: white;
+    background-color: #0059ff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s ease;
+    text-align: center;
+    margin: 0 auto;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.nav-link:hover {
+    background-color: #007bff;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* Better what are energy drinks */
+
+
+.WAEG {
+    max-width: 750px;
+    margin: 30px 0 30px 0;
+    padding: 20px 0;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.8;
+    color: #333;
+    text-align: left;
+    margin-left: 10px;
+}
+
+.HomescreenPhotos {
+    flex-direction: column;
+    display: flex;
+    justify-items: flex-end;
+    align-content: flex-end;
+    max-width: 300px;
+    min-width: 100px;
+}
+
+.BEDI{
+    flex-direction: column;
+    display: flex;
+    justify-content: flex-start;
+    max-width: 650px;
+}
+
+.DRL{
+  max-width: 650px;
+  font-weight:bold;
+}
+
+.redbull-content {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.RDI {
+    width: 150px;
+    height: auto;
+    margin-left: auto;
+}

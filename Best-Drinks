@@ -1,0 +1,31 @@
+<!DOCTYPE html> 
+<html>
+  <head>
+     <link rel="stylesheet" href="style.css">
+     <a class="nav-link" href="Homepage.html">Homepage</a>
+     <a class="nav-link" href="Bad4u">Bad for you?</a>
+
+  </head>
+  <body>
+    <h1 class="Titles">Best energy drinks</h1>
+    
+    <h2 class="BEDI">There are many differnt of energy drinks but, here are some global favorites!!</h2>
+
+<div class="DRL">
+    <ol>
+        <li>
+            <div class="redbull-content">
+                <div>
+                    <h3>Red Bull</h3>
+                    <p>Red Bull is widely regarded as one of the best energy drinks. It is known for a reliable, consistent, and predictable taste.</p>
+                </div>
+
+                <img class="RDI" src="WatermellonRedBull.png" alt="Watermelon Red Bull">
+            </div>
+        </li>
+    </ol>
+</div>
+</body>
+
+ </body>
+</html>
