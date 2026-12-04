@@ -56,12 +56,18 @@ body {
 }
 
 .HomescreenPhotos {
-    flex-direction: column;
-    display: flex;
-    justify-items: flex-end;
-    align-content: flex-end;
+    display: block;
+    width: 100%;
     max-width: 300px;
-    min-width: 100px;
+    height: auto;
+}
+
+.homescreen-photos {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 16px;
 }
 
 .BEDI{
