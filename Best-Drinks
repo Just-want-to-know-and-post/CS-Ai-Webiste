@@ -2,8 +2,8 @@
 <html>
   <head>
      <link rel="stylesheet" href="style.css">
-     <a class="nav-link" href="Homepage.html">Homepage</a>
-     <a class="nav-link" href="Bad4u">Bad for you?</a>
+     <a class="nav-link" href="index.html">Homepage</a>
+     <a class="nav-link" href="Bad4u.html">Bad for you?</a>
 
   </head>
   <body>

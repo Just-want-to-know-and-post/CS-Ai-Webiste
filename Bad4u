@@ -2,11 +2,11 @@
 <html>
   <head>
      <link rel="stylesheet" href="style.css">
-     <a class="nav-link" href="Homepage.html">Homepage</a>
-     <a class="nav-link" href="Best-Drinks">Best Engery Drinks</a>
+     <a class="nav-link" href="index.html">Homepage</a>
+     <a class="nav-link" href="Best-Drinks.html">Best Energy Drinks</a>
 
   </head>
   <body>
-    <h1 class="Titles">Are engery Drinks bad for you?</h1>  
+    <h1 class="Titles">Are Energy Drinks bad for you?</h1>  
  </body>
 </html>
