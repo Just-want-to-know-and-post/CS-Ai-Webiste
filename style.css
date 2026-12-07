@@ -107,6 +107,17 @@ body {
     width: 150px;
     height: auto;
     margin-left: auto;
+    transition: transform 0.2s ease;
+}
+
+.RDI:hover,
+.MDI:hover,
+.ANDI:hover,
+.GDI:hover,
+.CDI:hover,
+.BDI:hover,
+.C4DI:hover {
+    transform: scale(1.15);
 }
 
 .ANDI {
