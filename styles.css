@@ -108,6 +108,7 @@ body {
     border-style: solid;
     border-color: rgb(255, 210, 210);
     border-radius: 12px;
+    transition: transform 0.2s ease;
 }
 
 .ANDI {
@@ -121,11 +122,6 @@ body {
 .CDI:hover,
 .BDI:hover,
 .C4DI:hover {
-    width: 160px;
-    height: 160px;
+    transform: scale(1.15);
     border-color: rgb(0, 89, 255);
-}
-
-.ANDI:hover {
-    width: 130px;
 }
