@@ -1,6 +1,9 @@
 body {
-    background-color: rgb(255, 210, 210);
+    /*background-color: rgb(255, 210, 210);*/
     color: rgb(51, 51, 51);
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYXdLDxa9l8b863V1yXEsxwnfVTvG-DIOn4Zn4f7tMCTX2rKuilvnIZK0K&s=10");
+    background-size: cover;
+    background-position: center;
 }
 
 .navbar {
